@@ -1,0 +1,101 @@
+\documentclass[10pt,a4paper]{article}
+\input{preamble}
+
+\begin{document}
+
+% --- HEADER ---
+\cvheader{ANDREW C. HUNT}{
+  Cambridge, UK \enspace{\color{rulegray}|}\enspace
+  07747 895934 \enspace{\color{rulegray}|}\enspace
+  \href{mailto:ach221@cam.ac.uk}{ach221@cam.ac.uk} \enspace{\color{rulegray}|}\enspace
+  \href{https://github.com/ACHunt123}{github.com/ACHunt123}
+}
+
+% --- RESEARCH PROFILE ---
+\section{Research Profile}
+Fourth-year theoretical chemistry PhD student at the University of Cambridge specializing in statistical mechanics, path-integral methods, and discrete optimization. Applying Markov Chain Monte Carlo (MCMC) sampling and thermodynamic tools to AI safety---specifically quantifying adversarial robustness gaps in LLM monitor-generator pipelines.
+
+% --- EDUCATION ---
+\section{Education}
+
+\cventry{University of Cambridge}{PhD in Theoretical Chemistry (Althorpe Group)}{Sep 2023 -- Jul 2027}
+\begin{itemize}
+  \item Designing exact and approximate path-integral theories for open quantum systems.
+  \item \textbf{1st Prize}, University of Cambridge Theory Showcase Poster (2025): ``Taming the Pulsating Blob: Ring-Polymer Insights into Hierarchical Equations of Motion''.
+  \item Awarded travel scholarship to attend the 2026 TexQ Conference on Open Quantum Systems.
+\end{itemize}
+
+\cventry{University of Oxford}{MChem in Chemistry (Pembroke College)}{Sep 2019 -- Jul 2023}
+\begin{itemize}
+  \item \textbf{Ranked 6th/$\sim$160} in Finals (5th/$\sim$160 in 2nd Year); \textbf{Distinction (84\%)} in Quantum Supplementary course.
+  \item \textbf{1st Prize}, Part II (Masters) Thesis in Physical and Theoretical Chemistry (2023): ``Chemical Reaction Dynamics under Vibrational Strong Coupling''.
+  \item \textbf{Gibbs Prize} for exceptional performance in University Organic Chemistry exams (2022) and \textbf{Inorganic Chemistry Prize} (2022).
+  \item Pembroke College Oxford Academic Excellence and Community Building Award (2023).
+\end{itemize}
+
+\cventry{St Paul's School}{}{Sep 2014 -- Sep 2019}
+\begin{itemize}
+  \item \textbf{A-Levels:} Mathematics (A$^*$), Chemistry (A$^*$), Physics (A$^*$), Engineering EPQ (A$^*$).
+  \item \textbf{Declaimer at 2019 Apposition}, delivering lecture titled ``Chemical Morphogenesis in Reaction-Diffusion Systems''.
+\end{itemize}
+
+% --- PUBLICATIONS & PREPRINTS ---
+\section{Publications \& Preprints}
+\begin{enumerate}
+  \item \textbf{A.~C. Hunt} and S.~C. Althorpe, ``Exploiting the path-integral radius of gyration in open quantum dynamics,'' \textit{J. Chem. Phys.} \textbf{164}, 084113 (2026).
+  \item V.~G. Sadhasivam, \textbf{A.~C. Hunt}, L.~Meuser, Y.~Litman, and S.~C. Althorpe, ``Thermal quenching of classical and semiclassical scrambling,'' \textit{Phys. Rev. E} \textbf{110}, L012204 (2024).
+  \item \textbf{A.~C. Hunt}, K.~G. Near, and S.~C. Althorpe, ``Compact representation of Bosonic and Fermionic distributions: Further exploitation of radius of gyration fitting'' [Manuscript in preparation].
+\end{enumerate}
+
+% --- SELECTED AI SAFETY & COMPUTATIONAL PROJECTS ---
+\section{Selected AI Safety \& Computational Projects}
+
+\cvproject{Asymmetric Robustness in LLM Monitor-Generator Pipelines}{Python, Parallel Tempering MCMC}{\href{https://github.com/ACHunt123}{github.com/ACHunt123/[repo-name]}}
+\begin{itemize}
+  \item Formulated discrete character-level adversarial search over LLM input guardrails (\texttt{qwen3.5:4b}) using Parallel Tempering MCMC guided by continuous log-odds margins ($\log P(\mathrm{ALLOW}) - \log P(\mathrm{BLOCK})$).
+  \item Demonstrated that minimal character perturbations bypass input safety classifiers while preserving downstream generator comprehension, mapping Attack Success Rate (ASR) against Levenshtein edit distance and random-noise baselines [insert final metrics across $N$ prompts].
+\end{itemize}
+
+\cvproject{Feom: Hierarchical Equations of Motion Solver}{Fortran, Python}{\href{https://github.com/ACHunt123/Feom}{github.com/ACHunt123/Feom}}
+\begin{itemize}
+  \item Developed an open-source Fortran propagation code for Hierarchical Equations of Motion (HEOM) with Python interfaces to simulate exact non-Markovian open quantum system dynamics, supporting benchmark validation for published path-integral research.
+\end{itemize}
+
+\cvproject{Simulated Annealing Dining Allocation Optimizer}{Python}{\href{https://github.com/ACHunt123/MCR_Dining}{github.com/ACHunt123/MCR\_Dining}}
+\begin{itemize}
+  \item Designed and deployed a simulated annealing discrete optimization solver to schedule Gonville \& Caius College formal dining seating under multi-party preference and table-capacity constraints (2025--2026).
+\end{itemize}
+
+% --- TEACHING & SUPERVISION ---
+\section{Teaching \& Supervision}
+
+\cventry{University of Cambridge}{Undergraduate Supervisor \& Theory Lab Demonstrator}{Feb 2025 -- Present}
+\begin{itemize}
+  \item Supervised the Part IA Thermodynamics and Kinetics course and demonstrated in computational theory laboratories.
+\end{itemize}
+
+\cventry{Pembroke College, University of Oxford}{Finals Revision Tutor}{Oct 2022 -- Jul 2023}
+\begin{itemize}
+  \item Delivered small-group revision classes to 3rd-year Chemistry undergraduates in preparation for Final Honour School examinations.
+\end{itemize}
+
+\cventry{Renewed Learning UK}{Academic Tutor}{Sep 2019 -- Oct 2021}
+\begin{itemize}
+  \item Provided one-on-one tutoring in A-Level Chemistry and Physics.
+\end{itemize}
+
+% --- TECHNICAL SKILLS ---
+\section{Technical Skills}
+\begin{itemize}
+  \item \textbf{Programming \& Scientific Computing:} Python (NumPy, SciPy, Matplotlib, Ollama/LLM APIs), Fortran 90/77, Linux/HPC environments, \LaTeX, Git.
+  \item \textbf{Quantitative \& Optimization Methods:} Markov Chain Monte Carlo (Parallel Tempering, Simulated Annealing), Path-Integral Molecular Dynamics, Statistical Mechanics, Log-Probabilistic Evaluation.
+\end{itemize}
+
+% --- LEADERSHIP & INTERESTS ---
+\section{Leadership \& Interests}
+\begin{itemize}
+  \item \textbf{College Governance \& Outreach:} Welfare Officer (2026--Present) and Dining Officer (2025--2026), Gonville \& Caius College; STEM SMART mentor supporting disadvantaged prospective university applicants; Pembroke College FC Social Secretary (2020).
+  \item \textbf{Endurance \& Music:} Completed a 1,367\,km Land's End to John o' Groats 12-person relay raising funds for CALM (2021); experienced jazz pianist.
+\end{itemize}
+
+\end{document}
